@@ -6,6 +6,13 @@ the token sync); additive-only, non-visual changes are **patch**.
 
 ## [Unreleased]
 
+### Spacing is now 4, 8, 12, then multiples of 8
+
+- **Breaking:** `--space-500` and `--space-inset-lg` (20px) are removed. Use `--space-stack`
+  (16px) or `--space-inset` (24px).
+- **Visual:** tab side padding is 16px (was 20px); the work card footer's bottom padding is
+  8px (was 6px), now the `--work-card-footer-padding-bottom` token.
+
 
 ### Changed
 

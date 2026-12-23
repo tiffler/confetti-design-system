@@ -200,10 +200,6 @@
       "value": "{space.400}",
       "comment": "16px — vertical rhythm inside a container"
     },
-    "inset-lg": {
-      "value": "{space.500}",
-      "comment": "20px — roomy inset (e.g. stat cards)"
-    },
     "inset": {
       "value": "{space.600}",
       "comment": "24px — standard container padding"

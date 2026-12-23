@@ -1,5 +1,5 @@
 {
-  "$comment": "Ordinal space ramp. Step names are positions, not values. `0` is kept as itself: zero is the absence of a step rather than a step on the ramp.",
+  "$comment": "Ordinal space ramp. Step names are positions, not values. The scale is 4, 8, 12, then multiples of 8; step 500 (20px) was retired and the later names kept. `0` is kept as itself: zero is the absence of a step rather than a step on the ramp.",
   "space": {
     "0": {
       "value": "0"
@@ -15,9 +15,6 @@
     },
     "400": {
       "value": "16px"
-    },
-    "500": {
-      "value": "20px"
     },
     "600": {
       "value": "24px"

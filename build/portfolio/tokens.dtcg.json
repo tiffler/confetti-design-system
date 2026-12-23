@@ -1588,13 +1588,6 @@
           "com.confetti.cssVariable": "--space-400"
         }
       },
-      "500": {
-        "$value": "20px",
-        "$type": "dimension",
-        "$extensions": {
-          "com.confetti.cssVariable": "--space-500"
-        }
-      },
       "600": {
         "$value": "24px",
         "$type": "dimension",
@@ -1683,14 +1676,6 @@
         "$description": "16px — vertical rhythm inside a container",
         "$extensions": {
           "com.confetti.cssVariable": "--space-stack"
-        }
-      },
-      "inset-lg": {
-        "$value": "20px",
-        "$type": "dimension",
-        "$description": "20px — roomy inset (e.g. stat cards)",
-        "$extensions": {
-          "com.confetti.cssVariable": "--space-inset-lg"
         }
       },
       "inset": {
@@ -4256,9 +4241,9 @@
         }
       },
       "tab-padding-horizontal": {
-        "$value": "20px",
+        "$value": "16px",
         "$type": "other",
-        "$description": "20px — roomy, so the control reads at a comfortable tap size",
+        "$description": "16px — roomy, so the control reads at a comfortable tap size",
         "$extensions": {
           "com.confetti.cssVariable": "--tabs-tab-padding-horizontal"
         }
@@ -4575,6 +4560,14 @@
         "$description": "how far the tag and index sit from the media edges",
         "$extensions": {
           "com.confetti.cssVariable": "--work-card-media-inset"
+        }
+      },
+      "footer-padding-bottom": {
+        "$value": "8px",
+        "$type": "other",
+        "$description": "8px — space under the title and meta line",
+        "$extensions": {
+          "com.confetti.cssVariable": "--work-card-footer-padding-bottom"
         }
       },
       "tag": {
@@ -6392,13 +6385,6 @@
           "com.confetti.cssVariable": "--space-400"
         }
       },
-      "500": {
-        "$value": "20px",
-        "$type": "dimension",
-        "$extensions": {
-          "com.confetti.cssVariable": "--space-500"
-        }
-      },
       "600": {
         "$value": "24px",
         "$type": "dimension",
@@ -6487,14 +6473,6 @@
         "$description": "16px — vertical rhythm inside a container",
         "$extensions": {
           "com.confetti.cssVariable": "--space-stack"
-        }
-      },
-      "inset-lg": {
-        "$value": "20px",
-        "$type": "dimension",
-        "$description": "20px — roomy inset (e.g. stat cards)",
-        "$extensions": {
-          "com.confetti.cssVariable": "--space-inset-lg"
         }
       },
       "inset": {
@@ -9060,9 +9038,9 @@
         }
       },
       "tab-padding-horizontal": {
-        "$value": "20px",
+        "$value": "16px",
         "$type": "other",
-        "$description": "20px — roomy, so the control reads at a comfortable tap size",
+        "$description": "16px — roomy, so the control reads at a comfortable tap size",
         "$extensions": {
           "com.confetti.cssVariable": "--tabs-tab-padding-horizontal"
         }
@@ -9379,6 +9357,14 @@
         "$description": "how far the tag and index sit from the media edges",
         "$extensions": {
           "com.confetti.cssVariable": "--work-card-media-inset"
+        }
+      },
+      "footer-padding-bottom": {
+        "$value": "8px",
+        "$type": "other",
+        "$description": "8px — space under the title and meta line",
+        "$extensions": {
+          "com.confetti.cssVariable": "--work-card-footer-padding-bottom"
         }
       },
       "tag": {
@@ -11196,13 +11182,6 @@
           "com.confetti.cssVariable": "--space-400"
         }
       },
-      "500": {
-        "$value": "20px",
-        "$type": "dimension",
-        "$extensions": {
-          "com.confetti.cssVariable": "--space-500"
-        }
-      },
       "600": {
         "$value": "24px",
         "$type": "dimension",
@@ -11291,14 +11270,6 @@
         "$description": "16px — vertical rhythm inside a container",
         "$extensions": {
           "com.confetti.cssVariable": "--space-stack"
-        }
-      },
-      "inset-lg": {
-        "$value": "20px",
-        "$type": "dimension",
-        "$description": "20px — roomy inset (e.g. stat cards)",
-        "$extensions": {
-          "com.confetti.cssVariable": "--space-inset-lg"
         }
       },
       "inset": {
@@ -13872,9 +13843,9 @@
         }
       },
       "tab-padding-horizontal": {
-        "$value": "20px",
+        "$value": "16px",
         "$type": "other",
-        "$description": "20px — roomy, so the control reads at a comfortable tap size",
+        "$description": "16px — roomy, so the control reads at a comfortable tap size",
         "$extensions": {
           "com.confetti.cssVariable": "--tabs-tab-padding-horizontal"
         }
@@ -14191,6 +14162,14 @@
         "$description": "how far the tag and index sit from the media edges",
         "$extensions": {
           "com.confetti.cssVariable": "--work-card-media-inset"
+        }
+      },
+      "footer-padding-bottom": {
+        "$value": "8px",
+        "$type": "other",
+        "$description": "8px — space under the title and meta line",
+        "$extensions": {
+          "com.confetti.cssVariable": "--work-card-footer-padding-bottom"
         }
       },
       "tag": {
@@ -16008,13 +15987,6 @@
           "com.confetti.cssVariable": "--space-400"
         }
       },
-      "500": {
-        "$value": "20px",
-        "$type": "dimension",
-        "$extensions": {
-          "com.confetti.cssVariable": "--space-500"
-        }
-      },
       "600": {
         "$value": "24px",
         "$type": "dimension",
@@ -16103,14 +16075,6 @@
         "$description": "16px — vertical rhythm inside a container",
         "$extensions": {
           "com.confetti.cssVariable": "--space-stack"
-        }
-      },
-      "inset-lg": {
-        "$value": "20px",
-        "$type": "dimension",
-        "$description": "20px — roomy inset (e.g. stat cards)",
-        "$extensions": {
-          "com.confetti.cssVariable": "--space-inset-lg"
         }
       },
       "inset": {
@@ -18684,9 +18648,9 @@
         }
       },
       "tab-padding-horizontal": {
-        "$value": "20px",
+        "$value": "16px",
         "$type": "other",
-        "$description": "20px — roomy, so the control reads at a comfortable tap size",
+        "$description": "16px — roomy, so the control reads at a comfortable tap size",
         "$extensions": {
           "com.confetti.cssVariable": "--tabs-tab-padding-horizontal"
         }
@@ -19003,6 +18967,14 @@
         "$description": "how far the tag and index sit from the media edges",
         "$extensions": {
           "com.confetti.cssVariable": "--work-card-media-inset"
+        }
+      },
+      "footer-padding-bottom": {
+        "$value": "8px",
+        "$type": "other",
+        "$description": "8px — space under the title and meta line",
+        "$extensions": {
+          "com.confetti.cssVariable": "--work-card-footer-padding-bottom"
         }
       },
       "tag": {
@@ -20820,13 +20792,6 @@
           "com.confetti.cssVariable": "--space-400"
         }
       },
-      "500": {
-        "$value": "20px",
-        "$type": "dimension",
-        "$extensions": {
-          "com.confetti.cssVariable": "--space-500"
-        }
-      },
       "600": {
         "$value": "24px",
         "$type": "dimension",
@@ -20915,14 +20880,6 @@
         "$description": "16px — vertical rhythm inside a container",
         "$extensions": {
           "com.confetti.cssVariable": "--space-stack"
-        }
-      },
-      "inset-lg": {
-        "$value": "20px",
-        "$type": "dimension",
-        "$description": "20px — roomy inset (e.g. stat cards)",
-        "$extensions": {
-          "com.confetti.cssVariable": "--space-inset-lg"
         }
       },
       "inset": {
@@ -23489,9 +23446,9 @@
         }
       },
       "tab-padding-horizontal": {
-        "$value": "20px",
+        "$value": "16px",
         "$type": "other",
-        "$description": "20px — roomy, so the control reads at a comfortable tap size",
+        "$description": "16px — roomy, so the control reads at a comfortable tap size",
         "$extensions": {
           "com.confetti.cssVariable": "--tabs-tab-padding-horizontal"
         }
@@ -23808,6 +23765,14 @@
         "$description": "how far the tag and index sit from the media edges",
         "$extensions": {
           "com.confetti.cssVariable": "--work-card-media-inset"
+        }
+      },
+      "footer-padding-bottom": {
+        "$value": "8px",
+        "$type": "other",
+        "$description": "8px — space under the title and meta line",
+        "$extensions": {
+          "com.confetti.cssVariable": "--work-card-footer-padding-bottom"
         }
       },
       "tag": {
@@ -25625,13 +25590,6 @@
           "com.confetti.cssVariable": "--space-400"
         }
       },
-      "500": {
-        "$value": "20px",
-        "$type": "dimension",
-        "$extensions": {
-          "com.confetti.cssVariable": "--space-500"
-        }
-      },
       "600": {
         "$value": "24px",
         "$type": "dimension",
@@ -25720,14 +25678,6 @@
         "$description": "16px — vertical rhythm inside a container",
         "$extensions": {
           "com.confetti.cssVariable": "--space-stack"
-        }
-      },
-      "inset-lg": {
-        "$value": "20px",
-        "$type": "dimension",
-        "$description": "20px — roomy inset (e.g. stat cards)",
-        "$extensions": {
-          "com.confetti.cssVariable": "--space-inset-lg"
         }
       },
       "inset": {
@@ -28294,9 +28244,9 @@
         }
       },
       "tab-padding-horizontal": {
-        "$value": "20px",
+        "$value": "16px",
         "$type": "other",
-        "$description": "20px — roomy, so the control reads at a comfortable tap size",
+        "$description": "16px — roomy, so the control reads at a comfortable tap size",
         "$extensions": {
           "com.confetti.cssVariable": "--tabs-tab-padding-horizontal"
         }
@@ -28613,6 +28563,14 @@
         "$description": "how far the tag and index sit from the media edges",
         "$extensions": {
           "com.confetti.cssVariable": "--work-card-media-inset"
+        }
+      },
+      "footer-padding-bottom": {
+        "$value": "8px",
+        "$type": "other",
+        "$description": "8px — space under the title and meta line",
+        "$extensions": {
+          "com.confetti.cssVariable": "--work-card-footer-padding-bottom"
         }
       },
       "tag": {

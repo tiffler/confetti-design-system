@@ -10,7 +10,7 @@ import { SpacingScale, RadiusGrid } from './Specimens';
 What components and layouts reference — never the raw scale. Two families sit over one
 primitive ramp, so every primitive is adopted into a named role.
 
-**Component scale** — the tight rhythm inside controls and cards (4 · 8 · 12 · 16 · 20 · 24):
+**Component scale** — the tight rhythm inside controls and cards (4 · 8 · 12 · 16 · 24):
 
 <SpacingScale
   names={[
@@ -19,7 +19,6 @@ primitive ramp, so every primitive is adopted into a named role.
     'space-inset-tight',
     'space-inset-sm',
     'space-stack',
-    'space-inset-lg',
     'space-inset',
   ]}
 />
@@ -38,7 +37,7 @@ primitive ramp, so every primitive is adopted into a named role.
 
 ## Primitive scale
 
-The 4px-based ramp the semantic roles alias. Theme-independent — these do not
+The 4 · 8 · 12, then multiples-of-8 ramp the semantic roles alias. Theme-independent — these do not
 change with theme or mode.
 
 <SpacingScale
@@ -47,7 +46,6 @@ change with theme or mode.
     'space-200',
     'space-300',
     'space-400',
-    'space-500',
     'space-600',
     'space-700',
     'space-800',

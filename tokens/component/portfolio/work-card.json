@@ -45,6 +45,10 @@
       "value": "{space.inset-sm}",
       "comment": "how far the tag and index sit from the media edges"
     },
+    "footer-padding-bottom": {
+      "value": "{space.inset-tight}",
+      "comment": "8px — space under the title and meta line"
+    },
     "tag": {
       "fill": {
         "value": "{surface.card}"
