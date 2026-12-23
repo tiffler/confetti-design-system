@@ -49,8 +49,8 @@
       "value": "{font.tracking.label}"
     },
     "tab-padding-horizontal": {
-      "value": "{space.inset-lg}",
-      "comment": "20px — roomy, so the control reads at a comfortable tap size"
+      "value": "{space.stack}",
+      "comment": "16px — roomy, so the control reads at a comfortable tap size"
     },
     "tab-padding-vertical": {
       "value": "{space.inset-sm}",

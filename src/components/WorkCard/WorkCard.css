@@ -111,7 +111,7 @@
   gap: var(--work-card-gap);
   /* Line the text up with the media's inner edge rather than the card's. */
   padding-inline: var(--work-card-media-inset);
-  padding-block-end: calc(var(--work-card-media-inset) / 2);
+  padding-block-end: var(--work-card-footer-padding-bottom);
 }
 
 .cf-work-card__title {

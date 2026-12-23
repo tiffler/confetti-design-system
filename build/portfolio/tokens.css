@@ -211,7 +211,6 @@
   --space-200: 8px;
   --space-300: 12px;
   --space-400: 16px;
-  --space-500: 20px;
   --space-600: 24px;
   --space-700: 32px;
   --space-800: 40px;
@@ -224,7 +223,6 @@
   --space-inset-tight: 8px;
   --space-inset-sm: 12px;
   --space-stack: 16px;
-  --space-inset-lg: 20px;
   --space-inset: 24px;
   --space-stack-lg: 32px;
   --space-layout-sm: 40px;
@@ -521,7 +519,7 @@
   --tabs-font-size: var(--font-size-body-secondary);
   --tabs-font-weight: var(--font-weight-label);
   --tabs-tracking: var(--font-tracking-label);
-  --tabs-tab-padding-horizontal: var(--space-inset-lg);
+  --tabs-tab-padding-horizontal: var(--space-stack);
   --tabs-tab-padding-vertical: var(--space-inset-sm);
   --tabs-transition-duration: var(--motion-duration-interaction);
   --tabs-transition-easing: var(--motion-easing-interaction);
@@ -564,6 +562,7 @@
   --work-card-transition-easing: var(--motion-easing-interaction);
   --work-card-media-fill: var(--surface-panel);
   --work-card-media-inset: var(--space-inset-sm);
+  --work-card-footer-padding-bottom: var(--space-inset-tight);
   --work-card-tag-fill: var(--surface-card);
   --work-card-tag-text: var(--text-default);
   --work-card-tag-border: var(--borders-stroke-color-subtle);
